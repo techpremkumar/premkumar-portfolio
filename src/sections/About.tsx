@@ -28,9 +28,9 @@ export const About = () => (
             <div className="relative overflow-hidden rounded-[1.8rem] border border-line bg-ink-800">
               <img
                 src="/images/prem.jpg"
-                alt="Portrait of Premkumar V"
-                width={640}
-                height={800}
+                alt="Portrait of Premkumar V in a charcoal suit"
+                width={1000}
+                height={1250}
                 loading="lazy"
                 decoding="async"
                 className="aspect-[4/5] w-full object-cover object-center transition-transform duration-700 ease-expo hover:scale-[1.03]"
